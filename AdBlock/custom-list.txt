@@ -228,3 +228,5 @@ zhihu.com##.css-1ynzxqw
 stackoverflow.com###onetrust-consent-sdk
 bilibili.com##.floor-single-card
 youtube.com##ytd-rich-item-renderer ~ ytd-rich-section-renderer
+
+feishu.cn##div:has(.suite-clear)
